@@ -1,0 +1,66 @@
+import { photo } from '@/data/images/photo'
+import type { Project } from '@/types/project'
+
+
+export const projects: Project[] = [
+  {
+    slug: "olive-residence",
+    title: "The Olive Residence",
+    location: "Bengaluru",
+    category: "Residential",
+    year: "2026",
+    area: "2,800 sq ft",
+    image: photo("photo-1600210492486-724fe5c67fb0"),
+    excerpt: "A measured study in natural light, warm oak and the softer shades of home.",
+  },
+  {
+    slug: "terra-house",
+    title: "Terra House",
+    location: "Mysuru",
+    category: "Villa",
+    year: "2025",
+    area: "3,400 sq ft",
+    image: photo("photo-1600607687939-ce8a6c25118c"),
+    excerpt: "Earth-led materials and quiet courtyards bring a generous villa closer to nature.",
+  },
+  {
+    slug: "courtyard-home",
+    title: "The Courtyard Home",
+    location: "Mysuru",
+    category: "Residential",
+    year: "2025",
+    area: "2,200 sq ft",
+    image: photo("photo-1600607687920-4e2a09cf159d"),
+    excerpt: "A family home shaped around a small garden and the rituals of everyday life.",
+  },
+  {
+    slug: "casa-verde",
+    title: "Casa Verde",
+    location: "Bengaluru",
+    category: "Apartment",
+    year: "2024",
+    area: "1,650 sq ft",
+    image: photo("photo-1616486338812-3dadae4b4ace"),
+    excerpt: "Thoughtful storage and a leafy palette make this compact apartment feel expansive.",
+  },
+  {
+    slug: "walnut-study",
+    title: "The Walnut Study",
+    location: "Hyderabad",
+    category: "Residential",
+    year: "2024",
+    area: "420 sq ft",
+    image: photo("photo-1600566753086-00f18fb6b3ea"),
+    excerpt: "A room for deep work, lined in walnut and softened by a wash of afternoon light.",
+  },
+  {
+    slug: "coral-house",
+    title: "Coral House",
+    location: "Goa",
+    category: "Holiday Home",
+    year: "2023",
+    area: "2,100 sq ft",
+    image: photo("photo-1600607687644-c7171b42498f"),
+    excerpt: "A relaxed coastal home with honest textures and room to slow down.",
+  },
+];
