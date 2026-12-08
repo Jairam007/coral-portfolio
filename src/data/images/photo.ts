@@ -1,3 +1,3 @@
 
 
-export const photo = (id: string, width = 1400) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+export const photo = (id: string, width = 1400) => `${import.meta.env.BASE_URL}images/${id}-${width}.jpg`;

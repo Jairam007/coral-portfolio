@@ -25,7 +25,7 @@ public/                Favicon and SVG icons
 - Export each route page as the module's default export so React can lazy load it directly. Register it in `routes/AppRoutes.tsx` and add its path to `routes/routePaths.ts`. Preserve `HashRouter` while GitHub Pages hosts the site under `/coral-portfolio/`.
 - Put reusable React behavior in `hooks/` and pure helpers in `utils/` when they actually emerge. Put external API integrations in `services/`; no API integration currently exists.
 - Put shared TypeScript models in `types/`, and keep a form schema local to its page when only that page uses it.
-- Keep images, icons, fonts, and video under `assets/` when bundled, or `public/` for root served files. Current editorial photographs are remote URLs in `data/images/`.
+- Keep images, icons, fonts, and video under `assets/` when bundled, or `public/` for root served files. Editorial photographs live in `public/images/`; `data/images/photo.ts` builds URLs using the Vite base path.
 - Name components `PascalCase.tsx`, hooks `useThing.ts`, data `camelCase.ts`, and folders lowercase or kebab case.
 - Use the `@/` alias for imports that cross folder boundaries. Use relative imports only for files in the same feature folder.
 
