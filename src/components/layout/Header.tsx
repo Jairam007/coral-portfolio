@@ -19,23 +19,23 @@ export function Header() {
     document.body.classList.toggle('menu-open', open)
     return () => document.body.classList.remove('menu-open')
   }, [open])
-  return <header className={`site-header${scrolled || location.pathname !== '/' ? ' is-scrolled' : ''}${open ? ' menu-is-open' : ''}`}>
+  return <><header className={`site-header${scrolled || location.pathname !== '/' ? ' is-scrolled' : ''}${open ? ' menu-is-open' : ''}`}>
     <div className="header-inner">
       <Wordmark />
       <nav className="desktop-nav" aria-label="Main navigation">
         {navigation.map(([label, href]) => <NavLink key={href} to={href} end={href === '/'} className={({ isActive }) => isActive ? 'active' : ''}>{label}</NavLink>)}
       </nav>
       <Link className="header-cta" to="/consultation">Book a consultation <ArrowUpRight size={14} /></Link>
-      <button className="menu-toggle" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
+      <button className="menu-toggle" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="mobile-site-menu" onClick={() => setOpen(value => !value)}>{open ? <X /> : <Menu />}</button>
     </div>
-    <div className={`mobile-menu${open ? ' mobile-menu-open' : ''}`} aria-hidden={!open}>
+  </header>
+    <div id="mobile-site-menu" className={`mobile-menu${open ? ' mobile-menu-open' : ''}`} aria-hidden={!open}>
       <div className="mobile-menu-inner">
-        <Wordmark light />
         <nav aria-label="Mobile navigation">{navigation.map(([label, href], index) => <NavLink key={href} to={href} end={href === '/'} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}><span>0{index + 1}</span>{label}<ArrowUpRight size={18} /></NavLink>)}</nav>
         <Link className="button button-outline mobile-menu-button" to="/consultation" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Book a consultation <ArrowRight size={16} /></Link>
         <p className="mobile-menu-social">BENGALURU, INDIA <span>Instagram&nbsp;&nbsp; Pinterest</span></p>
       </div>
     </div>
-  </header>
+  </>
 }
 

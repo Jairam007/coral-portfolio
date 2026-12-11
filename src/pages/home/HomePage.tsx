@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BadgePercent, ClipboardCheck, Home, MessagesSquare, Ruler, ShieldCheck, Sparkles, Wallet, Wrench } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Hero } from './components/Hero'
 import { Introduction } from './components/Introduction'
@@ -77,22 +77,63 @@ export default function HomePage() {
           ))}
         </div>
       </section>
-      <section className="philosophy-band">
-        <span className="eyebrow">FIVE THINGS WE RETURN TO</span>
-        <div>
-          {[
-            ["LIGHT", "The first material of a room."],
-            ["MATERIAL", "Texture makes a place memorable."],
-            ["FORM", "A little balance brings calm."],
-            ["FUNCTION", "A beautiful room works beautifully."],
-            ["FEELING", "The space should feel like yours."],
-          ].map(([title, note]) => (
-            <div key={title}>
-              <span>{title}</span>
-              <p>{note}</p>
-            </div>
-          ))}
+      <section className="interiors-offering" aria-labelledby="interiors-offering-title">
+        <div className="interiors-offering-heading">
+          <div>
+            <span className="eyebrow">THOUGHTFULLY MADE, START TO FINISH</span>
+            <h2 id="interiors-offering-title">Our Interiors <em>Offering</em></h2>
+            <p>Everything your home needs, brought together with care.</p>
+          </div>
+          <Link className="button button-light" to="/consultation">Get free quote <ArrowUpRight size={16} aria-hidden="true" /></Link>
         </div>
+        <div className="interiors-offering-grid">
+          <article className="interiors-offering-card interiors-offering-services">
+            <h3><ShieldCheck aria-hidden="true" />Our services</h3>
+            <ul>
+              <li>Modular kitchens</li>
+              <li>Modular wardrobes</li>
+              <li>Lighting</li>
+              <li>Flooring</li>
+              <li>Electrical work</li>
+              <li>Civil work</li>
+              <li>False ceiling</li>
+              <li>Wall design &amp; painting</li>
+            </ul>
+          </article>
+          <article className="interiors-offering-card">
+            <h3><Wallet aria-hidden="true" />Price benefits</h3>
+            <ul>
+              <li>Flexible payment options — EMI solutions and payment schemes from leading financial partners.</li>
+              <li>No hidden costs — Transparent costing without last-minute additions.</li>
+            </ul>
+          </article>
+          <article className="interiors-offering-card">
+            <h3><Wrench aria-hidden="true" />Warranty</h3>
+            <ul>
+              <li>Lifetime Warranty* — Stay worry-free with our warranty policy on modular products.</li>
+              <li>Up to 1-year on-site service warranty¹ — Warranty on on-site services such as painting, electrical, plumbing and more.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section className="philosophy-band">
+        <h2>Your Home Interior Journey — Simple, Fast &amp; Hassle Free in Bangalore</h2>
+        <ol className="journey-steps">
+          {[
+            { title: 'CONSULT', note: "Let's understand your dream.", icon: MessagesSquare },
+            { title: 'DESIGN', note: 'We bring your vision to life.', icon: Sparkles },
+            { title: '10% COMMITMENT', note: 'Your design journey begins.', icon: BadgePercent },
+            { title: '40% DESIGN APPROVAL', note: 'Your vision gets ready to become reality.', icon: ClipboardCheck },
+            { title: '50% SITE VISIT', note: 'We measure, plan & prepare your space.', icon: Ruler },
+            { title: 'MOVE IN', note: 'Step into your happy home.', icon: Home },
+          ].map(({ title, note, icon: Icon }) => (
+            <li key={title}>
+              <span className="journey-icon"><Icon size={27} strokeWidth={1.35} aria-hidden="true" /></span>
+              <h3>{title}</h3>
+              <p>{note}</p>
+            </li>
+          ))}
+        </ol>
       </section>
       {/* <section className="full-image-break">
         <img src={images.feature} alt="Sunlight tracing the textures of a thoughtfully designed home" loading="lazy" />
