@@ -12,6 +12,29 @@ export default function ProjectDetailPage() {
   const project = projects[projectIndex];
   if (!project) return <NotFoundPage message="We couldn't find that project." />;
   const next = projects[(projectIndex + 1) % projects.length];
+  if (project.status === 'Concept') return (
+    <>
+      <Seo title={project.title} description={project.excerpt} />
+      <section className="detail-hero">
+        <img src={project.image} alt={`Illustrative image for ${project.title}`} />
+        <div>
+          <span className="eyebrow">SAMPLE CONCEPT · {project.category.toUpperCase()}</span>
+          <h1>{project.title}</h1>
+          <p>Illustrative image · Project details coming soon</p>
+        </div>
+      </section>
+      <section className="project-overview">
+        <div>
+          <span className="eyebrow">A SPACE TO IMAGINE</span>
+          <h2>Designed around <em>your story.</em></h2>
+        </div>
+        <div>
+          <p>{project.excerpt}</p>
+          <Link to="/contact" className="text-link">Discuss your project <ArrowRight size={15} /></Link>
+        </div>
+      </section>
+    </>
+  );
   const gallery = [images.studio, images.feature, images.materials];
   return (
     <>

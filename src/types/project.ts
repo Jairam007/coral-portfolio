@@ -9,5 +9,6 @@ export type Project = {
   area: string;
   image: string;
   excerpt: string;
+  status?: 'Concept';
 };
 
