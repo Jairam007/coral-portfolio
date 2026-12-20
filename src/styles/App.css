@@ -1917,6 +1917,13 @@ svg {
   color: #737168;
   font-size: 12px;
 }
+.faq-group + .faq-group {
+  margin-top: 36px;
+}
+.faq-group > h2 {
+  margin-bottom: 18px;
+  font-size: 22px;
+}
 .faq-item {
   border-top: 1px solid #d6cfc3;
 }

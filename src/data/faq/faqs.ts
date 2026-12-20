@@ -1,45 +1,51 @@
-
-
-
-export const faqs = [
-  [
-    "What type of projects do you take on?",
-    "We work across residential interiors, apartments, villas, renovations and select boutique commercial and hospitality spaces.",
-  ],
-  [
-    "What is your design process?",
-    "We begin with a discovery conversation, then move through concept, design development, documentation, execution coordination and final styling.",
-  ],
-  [
-    "How long does an interior design project take?",
-    "It depends on the scale and scope. A full-home project typically spans several months, including design and execution. We will share a tailored timeline at the outset.",
-  ],
-  [
-    "Do you work outside Bengaluru?",
-    "Yes. Our studio is based in Bengaluru and we consider projects across India, including Mysuru, Hyderabad, Chennai, Mumbai, Pune and Goa.",
-  ],
-  [
-    "Do you provide execution services?",
-    "We offer design-led execution coordination and work with trusted contractors and craftspeople. The exact scope is agreed before work begins.",
-  ],
-  [
-    "Can you work with an existing contractor?",
-    "Absolutely. We can collaborate with your contractor and provide the design drawings and coordination agreed in our scope.",
-  ],
-  [
-    "What is the minimum project budget?",
-    "Budgets vary with the size, condition and ambition of a project. Share a little about your space and investment range so we can advise on fit.",
-  ],
-  [
-    "Do you design furniture?",
-    "Yes. We design custom furniture and joinery where it helps a space work better or gives it a more personal character.",
-  ],
-  [
-    "Can you help with material selection?",
-    "Material and finish selection is part of our full-service offering and can also be engaged as a focused consultation.",
-  ],
-  [
-    "How do I start a project with Coral Interiors?",
-    "Tell us about your home through our consultation form. We will be in touch to arrange an introductory conversation.",
-  ],
+export const faqSections = [
+  {
+    title: "Getting started",
+    items: [
+      ["How do I start a project with Coral Interiors?", "Share a few details through our enquiry form or WhatsApp: your property type, location, and rough budget. We'll set up a free first consultation to understand how you live and what you want from the space."],
+      ["Do you charge for the first consultation?", "[No, the first consultation is free. / A small fee applies, adjusted against your final design fee.]"],
+      ["Which areas do you work in?", "We are based in Bengaluru and take on projects across [Bengaluru and nearby cities]. For projects outside this area, get in touch and we'll let you know what's possible."],
+      ["What types of spaces do you design?", "Apartments, independent homes, villas, and [offices / retail spaces]. Every project is designed around the people who will use it."],
+    ],
+  },
+  {
+    title: "Budget and pricing",
+    items: [
+      ["How much does interior design cost?", "Cost depends on the size of the space, the scope of work, and the materials chosen."],
+      ["How do you charge for your services?", "[Fixed design fee / percentage of project cost / per sq ft rate]. We explain the structure clearly in the proposal."],
+      ["What is the payment schedule?", "Payments are linked to milestones: [booking advance, design approval, material order, execution stages, handover]. The exact schedule is in your agreement."],
+      ["Can you work within a set budget?", "Yes. Tell us your budget upfront, and we'll prioritise where to spend and where to save, so the design stays true to your needs."],
+    ],
+  },
+  {
+    title: "Process and timelines",
+    items: [
+      ["What does your design process look like?", "Consult, Concept, Design, Execution, Handover. We begin by listening, then develop concepts and detailed drawings, manage the build, and finish with styling and handover."],
+      ["How long does a project take?", "A typical 2BHK takes about [10 to 12 weeks] from design approval to handover. Larger or more custom projects take longer, and we'll give you a clear timeline up front."],
+      ["Do I need to be present during the project?", "Not full time. We hold regular check-ins and share progress updates and photos, and we involve you for key decisions such as finishes and layouts."],
+      ["Can I make changes once the design is approved?", "Small changes are usually possible. Larger changes after execution begins can affect cost and timeline, so we confirm everything before work starts."],
+    ],
+  },
+  {
+    title: "Scope and services",
+    items: [
+      ["Do you handle civil work, electrical, and plumbing?", "[Yes, we manage the complete turnkey execution, including civil, electrical, plumbing, carpentry, and painting.]"],
+      ["Do you also supply furniture, lighting, and decor?", "Yes. We can design custom furniture and source lighting, soft furnishings, and art, so the finished space feels cohesive."],
+    ],
+  },
+  {
+    title: "Materials, quality, and aftercare",
+    items: [
+      ["What materials do you use?", "We select materials for durability, finish, and suitable in all climate, using [plywood, solid wood, quartz, natural stone, etc.]. You can see and approve samples before anything is ordered."],
+      ["Do you offer a warranty?", "[Yes, we provide a 10 years warranty on workmanship and carpentry.] Brand warranties apply to appliances and fittings."],
+      ["What happens if something needs fixing after handover?", "Contact us and we'll arrange an inspection. Issues covered under warranty are fixed at no extra cost."],
+    ],
+  },
+  {
+    title: "Working together",
+    items: [
+      ["Will I get 3D visuals before work begins?", "[Yes, we share 3D renders and detailed drawings for your approval, so you can see the design before it is built.]"],
+      ["Can I see your previous work?", "Yes. Browse our portfolio on the website, and we're happy to share more projects and client references on request."],
+    ],
+  },
 ];

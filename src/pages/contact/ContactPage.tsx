@@ -34,7 +34,7 @@ export default function ContactPage() {
           <a href="mailto:coralinteriors.co.in@gmail.com">
             coralinteriors.co.in@gmail.com <ArrowUpRight size={14} />
           </a>
-          <p>+91 70225 72792</p>
+          <p>+91 70225 72792 <br /> +91 74830 99087</p>
           <div className="contact-hours">
             <span>MONDAY - SATURDAY</span>
             <span>10:00 AM - 6:00 PM</span>

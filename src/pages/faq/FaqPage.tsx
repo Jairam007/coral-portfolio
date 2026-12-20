@@ -4,10 +4,10 @@ import { Link } from 'react-router-dom'
 import { Seo } from '@/components/common/Seo'
 import { PageIntro } from '@/components/common/PageIntro'
 import { GreenCta } from '@/components/common/GreenCta'
-import { faqs } from '@/data/faq/faqs'
+import { faqSections } from '@/data/faq/faqs'
 
 export default function FaqPage() {
-  const [open, setOpen] = useState<number | null>(0);
+  const [open, setOpen] = useState<string | null>(faqSections[0].items[0][0]);
   return (
     <>
       <Seo
@@ -34,15 +34,20 @@ export default function FaqPage() {
           </Link>
         </div>
         <div className="faq-list">
-          {faqs.map(([question, answer], index) => (
+          {faqSections.map(({ title, items }, sectionIndex) => (
+            <section className="faq-group" key={title}>
+              <h2>{title}</h2>
+              {items.map(([question, answer], index) => (
             <article key={question} className="faq-item">
-              <button aria-expanded={open === index} onClick={() => setOpen(open === index ? null : index)}>
-                <span>0{index + 1}</span>
+              <button aria-expanded={open === question} onClick={() => setOpen(open === question ? null : question)}>
+                <span>{String(faqSections.slice(0, sectionIndex).reduce((total, section) => total + section.items.length, 0) + index + 1).padStart(2, '0')}</span>
                 <strong>{question}</strong>
                 <ChevronDown size={17} />
               </button>
-              {open === index && <p>{answer}</p>}
+              {open === question && <p>{answer}</p>}
             </article>
+              ))}
+            </section>
           ))}
         </div>
       </section>
