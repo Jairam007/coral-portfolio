@@ -10,5 +10,6 @@ export type Project = {
   image: string;
   excerpt: string;
   status?: 'Concept';
+  gallery?: { src: string; alt: string }[];
 };
 
